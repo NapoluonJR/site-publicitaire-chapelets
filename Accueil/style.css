@@ -1,0 +1,253 @@
+.div1 {
+  display: flex;
+  align-items: center;
+  grid-column: 1 / 4;
+  margin-bottom: 5vh;
+  z-index: 1;
+}
+main {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(4, auto);
+  min-height: 100vh;
+  margin-top: 5vh;
+}
+.chapeletfaitmain {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: auto;
+}
+.section1 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-column: 1 / -1;
+  margin-bottom: 10vh;
+  margin-top: 10vh;
+  z-index: 1;
+}
+article {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #fdfbd4;
+  margin-left: 6vw;
+  margin-right: 6vw;
+  padding-top: 6vh;
+  padding-bottom: 6vh;
+  border-radius: 15%;
+  border: 2px solid goldenrod;
+}
+article p {
+  margin-top: 0%;
+}
+.imgarticle {
+  width: 13vw;
+  height: 30vh;
+  -webkit-mask-image: radial-gradient(circle, black 50%, transparent 100%);
+  mask-image: radial-gradient(circle, black 50%, transparent 100%);
+  border-radius: 10%;
+}
+#section2 {
+  grid-column: 1 / 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.div2 {
+  grid-column: 1 / 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10vh;
+  margin-bottom: 10vh;
+}
+h2 {
+  margin: 0%;
+}
+.notemoyenne {
+  font-family: "Parisienne";
+  font-size: 3rem;
+}
+.carousel-image {
+  height: 20vh;
+  width: 23vw;
+  position: absolute;
+  left: 50%;
+  border-radius: 7%;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border: 2px solid goldenrod;
+}
+.carousel {
+  width: 100vw;
+  height: 21vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  z-index: 2;
+}
+.fgauche {
+  margin-right: 350px;
+  z-index: 10;
+}
+.fdroite {
+  margin-left: 350px;
+  z-index: 10;
+}
+.aureole1 {
+  position: absolute;
+  right: -25%;
+  top: 18%;
+  width: 150vw;
+  transform: scaleX(-1);
+  z-index: 0;
+}
+@media (max-width: 768px) {
+    nav{
+      display: none;
+    }
+    .burger{
+      display: block;
+    }
+    nav.deroule{
+      display: block;
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 11vh;
+      left: 60vw;
+      z-index: 3;
+      width: 35vw;
+      background-image: url(../reutilisable/images/header-background-color.jpg);
+      border: 2px solid goldenrod;
+      border-radius: 15%;
+      }
+      header a {
+        margin-right: 0%;
+        margin-top: 1vh;
+        margin-bottom: 1vh;
+      }
+      .etsy{
+        width: 18vw;
+      }
+      header h1{
+        margin-left: 0%;
+      }
+      header{
+        display: flex;
+        justify-content: space-around;
+      }
+      header i{
+        color: white;
+      }
+      .div1{
+        display: flex;
+        flex-direction: column;
+      }
+      .grandtitre{
+        margin-top: 0%;
+        text-align: center;
+        font-size: 3.5rem;
+      }
+      .grandtitretexte{
+        width: 80vw;
+        text-align: center;
+      }
+      .div1 .etsy{
+        width: 65vw;
+        margin-bottom: 8vh;
+      }
+      .photovideo{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100vw;
+      }
+      .croixor{
+        width: 100%;
+      }
+      .containervideo{
+        width: 60vw;
+        height: 300px;
+        margin-bottom: 4vh;
+      }
+      .croixargent{
+        width: 60vw;
+        height: 300px;
+      }
+      .section1{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 5vh;
+      }
+      article{
+        width: 70vw;
+        height: 400px;
+      }
+      .imgarticle{
+        width: 45vw;
+        height: 70vh;
+      }
+      article .etsy{
+        width: 35vw;
+      }
+      .notemoyenne{
+        font-size: 2.2rem;
+        text-align: center;
+      }
+      .carousel-image{
+        transform: translateX(-50%) !important;
+        width: 70vw;
+      }
+      .fgauche{
+        margin-right: 63vw;
+      }
+       .fdroite{
+        margin-left: 0%;
+      }
+      .fgauche i{
+        font-size: 2.1rem;
+      }
+      .fdroite i{
+        font-size: 2.1rem;
+      }
+      
+      .div2{
+        text-align: center;
+      }
+      .goetsy{
+        font-size: 2.1rem;
+      }
+      .div2 .etsy{
+        width: 35vw;
+      }
+      .footerdiv{
+        display: flex;
+        flex-direction: column;
+        gap: 3vh;
+        margin-top: 2vh;
+      }
+      footer p{
+        margin-bottom: 0%;
+      }
+      .borderright{
+        border: none;
+      }
+      footer section{
+        display: flex;
+        align-items: center;
+        margin-top: 0%;
+      }
+      footer .copywrite{
+        margin-bottom: 2vh;
+      }
+      .aureole1, .fleurblancheg1, .fleurblancheg2, .fleurblanched1, .fleurblanched2 {
+        display: none;
+      }
+}

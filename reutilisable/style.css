@@ -1,0 +1,491 @@
+body {
+  margin: 0%;
+  padding: 0%;
+  max-width: 100vw;
+  min-height: 100vh;
+  background-image: url(images/background-color.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-image: url(images/header-background-color.jpg);
+  color: white;
+  border-top: 2px solid goldenrod;
+  border-bottom: 2px solid goldenrod;
+  font-family: "Parisienne";
+  z-index: 2;
+  position: relative
+}
+footer {
+  border-top: 2px solid goldenrod;
+  border-bottom: 2px solid goldenrod;
+  background-image: url(images/header-background-color.jpg);
+  color: white;
+  font-family: "Parisienne";
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.3rem;
+}
+.footerdiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 3vh;
+}
+footer section{
+  display: flex;
+  gap: 20px;
+  margin-top: 2vh;
+}
+footer p{
+  margin-top: 0%;
+}
+.borderright {
+  border-right: 1px solid white;
+  padding-right: 3vw;
+}
+footer i {
+  color: white;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+}
+header a {
+  margin-right: 30px;
+}
+header h1 {
+  margin-left: 30px;
+  color: white;
+}
+h1{
+  color: goldenrod;
+  font-family: 'Parisienne';
+}
+.grandtitre{
+  color: goldenrod;
+  font-size: 5rem;
+  font-family: 'Parisienne';
+  border-bottom: 2px solid goldenrod;
+  margin-bottom: 0%;
+    mask-image: radial-gradient(circle, black 50%, transparent 100%);
+}
+.etsy {
+  background-color: #ff6600;
+  padding: 10px;
+  border-radius: 10px;
+  width: 15vw;
+  text-align: center;
+  border: 2px solid goldenrod;
+  box-shadow: 10px 5px 5px goldenrod;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+.fleurblanched1 {
+  position: absolute;
+  right: -5%;
+  bottom: 25%;
+  width: 40vw;
+  z-index: 0;
+}
+.fleurblancheg1 {
+  position: absolute;
+  left: -5%;
+  bottom: 25%;
+  width: 40vw;
+  z-index: 0;
+  transform: scaleX(-1);
+}
+.fleurblanched2 {
+  position: absolute;
+  right: -5%;
+  top: 135%;
+  width: 40vw;
+  z-index: 0;
+}
+.fleurblancheg2 {
+  position: absolute;
+  left: -5%;
+  top: 135%;
+  width: 40vw;
+  z-index: 0;
+  transform: scaleX(-1);
+}
+.photovideo {
+  width: 40%;
+  text-align: center;
+  display: flex;
+  justify-content: space-evenly;
+}
+    .containervideo {
+  width: 16vw;
+  height: 375px;
+  overflow: hidden;
+}
+.croixor {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  mask-image: radial-gradient(circle, black 50%, transparent 100%);
+  border-radius: 10%;
+}
+.croixargent {
+  width: 14vw;
+  mask-image: radial-gradient(circle, black 50%, transparent 100%);
+  border-radius: 10%;
+}
+i{
+  color: goldenrod;
+}
+.carousel {
+  width: 100%;
+  max-width: 100vw;
+  height: 55vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 2;
+  gap: 10vw;
+}
+.carousel-image {
+  width: 16vw;
+  height: 375px;
+  position: absolute;
+  left: 50%;
+  border-radius: 7%;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border: 1px solid goldenrod;
+  
+}
+.carousel-image-0 {
+  transform: translateX(-50%) translateX(-120%) scale(0.6);
+  filter: brightness(40%);
+  z-index: 1;
+}
+.carousel-image-1 {
+  transform: translateX(-50%) translateX(-80%) scale(0.8);
+  filter: brightness(65%);
+  opacity: 1;
+  z-index: 2;
+}
+
+.carousel-image-2 {
+  transform: translateX(-50%) scale(1);
+  filter: brightness(100%);
+  opacity: 1;
+  z-index: 3;
+}
+
+.carousel-image-3 {
+  transform: translateX(-50%) translateX(80%) scale(0.8);
+  filter: brightness(65%);
+  opacity: 1;
+  z-index: 2;
+}
+
+.carousel-image-4 {
+  transform: translateX(-50%) translateX(120%) scale(0.6);
+  filter: brightness(40%);
+  opacity: 1;
+  z-index: 1;
+}
+
+.carousel-image-5 {
+  transform: translateX(-50%) scale(1.5);
+  filter: brightness(40%);
+  opacity: 0;
+  z-index: 1;
+}
+/* Image 0 : position -120% → disparaît vers la gauche (hors écran) */
+@keyframes move0to5 {
+  0% {
+    transform: translateX(-50%) translateX(-120%) scale(0.6);
+    filter: brightness(40%);
+    opacity: 1;
+    z-index: 1;
+  }
+  100% {
+    transform: translateX(-50%) translateX(-180%) scale(0.6);
+    filter: brightness(40%);
+    opacity: 0;
+    z-index: 1;
+  }
+}
+/* Image 1 : -80% → -120% */
+@keyframes move1to0 {
+  0% {
+    transform: translateX(-50%) translateX(-80%) scale(0.8);
+    filter: brightness(65%);
+    opacity: 1;
+    z-index: 2;
+  }
+  100% {
+    transform: translateX(-50%) translateX(-120%) scale(0.6);
+    filter: brightness(40%);
+    opacity: 1;
+    z-index: 1;
+  }
+}
+
+/* Image 2 : centre → -80% */
+@keyframes move2to1 {
+  0% {
+    transform: translateX(-50%) scale(1);
+    filter: brightness(100%);
+    opacity: 1;
+    z-index: 3;
+  }
+  100% {
+    transform: translateX(-50%) translateX(-80%) scale(0.8);
+    filter: brightness(65%);
+    opacity: 1;
+    z-index: 2;
+  }
+}
+
+/* Image 3 : +80% → centre */
+@keyframes move3to2 {
+  0% {
+    transform: translateX(-50%) translateX(80%) scale(0.8);
+    filter: brightness(65%);
+    opacity: 1;
+    z-index: 2;
+  }
+  100% {
+    transform: translateX(-50%) scale(1);
+    filter: brightness(100%);
+    opacity: 1;
+    z-index: 3;
+  }
+}
+
+/* Image 4 : +120% → +80% */
+@keyframes move4to3 {
+  0% {
+    transform: translateX(-50%) translateX(120%) scale(0.6);
+    filter: brightness(40%);
+    opacity: 1;
+    z-index: 1;
+  }
+  100% {
+    transform: translateX(-50%) translateX(80%) scale(0.8);
+    filter: brightness(65%);
+    opacity: 1;
+    z-index: 2;
+  }
+}
+
+/* Image 5 : cachée → +120% */
+@keyframes move5to4 {
+  0% {
+    transform: translateX(-50%) translateX(180%) scale(0.6);
+    filter: brightness(40%);
+    opacity: 0;
+    z-index: 1;
+  }
+  100% {
+    transform: translateX(-50%) translateX(120%) scale(0.6);
+    filter: brightness(40%);
+    opacity: 1;
+    z-index: 1;
+  }
+}
+.move0to5 {
+  animation: 3s ease-out move0to5;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+.move5to4 {
+  animation: 3s ease-out move5to4;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+.move4to3 {
+  animation: 3s ease-out move4to3;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+.move3to2 {
+  animation: 3s ease-out move3to2;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+.move2to1 {
+  animation: 3s ease-out move2to1;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+.move1to0 {
+  animation: 3s ease-out move1to0;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+
+@keyframes move5to0 {
+  0% {
+    transform: translateX(-50%) translateX(-180%) scale(0.6);
+    filter: brightness(40%);
+    opacity: 0;
+    z-index: 1;
+  }
+  100% {
+    transform: translateX(-50%) translateX(-120%) scale(0.6);
+    filter: brightness(40%);
+    opacity: 1;
+    z-index: 1;
+  }
+}
+
+@keyframes move0to1 {
+  0% {
+    transform: translateX(-50%) translateX(-120%) scale(0.6);
+    filter: brightness(40%);
+    opacity: 1;
+    z-index: 1;
+  }
+  100% {
+    transform: translateX(-50%) translateX(-80%) scale(0.8);
+    filter: brightness(65%);
+    opacity: 1;
+    z-index: 2;
+  }
+}
+
+@keyframes move1to2 {
+  0% {
+    transform: translateX(-50%) translateX(-80%) scale(0.8);
+    filter: brightness(65%);
+    opacity: 1;
+    z-index: 2;
+  }
+  100% {
+    transform: translateX(-50%) scale(1);
+    filter: brightness(100%);
+    opacity: 1;
+    z-index: 3;
+  }
+}
+
+@keyframes move2to3 {
+  0% {
+    transform: translateX(-50%) scale(1);
+    filter: brightness(100%);
+    opacity: 1;
+    z-index: 3;
+  }
+  100% {
+    transform: translateX(-50%) translateX(80%) scale(0.8);
+    filter: brightness(65%);
+    opacity: 1;
+    z-index: 2;
+  }
+}
+
+@keyframes move3to4 {
+  0% {
+    transform: translateX(-50%) translateX(80%) scale(0.8);
+    filter: brightness(65%);
+    opacity: 1;
+    z-index: 2;
+  }
+  100% {
+    transform: translateX(-50%) translateX(120%) scale(0.6);
+    filter: brightness(40%);
+    opacity: 1;
+    z-index: 1;
+  }
+}
+
+@keyframes move4to5 {
+  0% {
+    transform: translateX(-50%) translateX(120%) scale(0.6);
+    filter: brightness(40%);
+    opacity: 1;
+    z-index: 1;
+  }
+  100% {
+    transform: translateX(-50%) translateX(180%) scale(0.6);
+    filter: brightness(40%);
+    opacity: 0;
+    z-index: 1;
+  }
+}
+.move5to0 {
+  animation: 3s ease-out move5to0;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+.move4to5 {
+  animation: 3s ease-out move4to5;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+.move3to4 {
+  animation: 3s ease-out move3to4;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+.move2to3 {
+  animation: 3s ease-out move2to3;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+.move1to2 {
+  animation: 3s ease-out move1to2;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+.move0to1 {
+  animation: 3s ease-out move0to1;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+button {
+  background: none;
+  border: none;
+  padding: 0;
+}
+.fgauche {
+  margin-right: 150px;
+  z-index: 10;
+}
+.fdroite {
+  margin-left: 150px;
+  z-index: 10;
+}
+.goetsy {
+  font-family: "Parisienne";
+  font-size: 3rem;
+  margin-bottom: 0%;
+}
+.goetsy2 {
+  color: #ff6600;
+}
+.visite {
+  margin-top: 0%;
+}
+.logoetsy {
+  color: #ff6600;
+  background-color: white;
+  border-radius: 30%;
+}
+.burger{
+  display: none;
+}
