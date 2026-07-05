@@ -2,7 +2,7 @@
     <header>
       <h1>Sandy et Miky Design</h1>
       <nav>
-        <a href="http://localhost/site-publicitaire/Accueil">Accueil</a>
+        <a href="http://localhost/site-publicitaire">Accueil</a>
         <a href="http://localhost/site-publicitaire/Collections">Collections</a>
         <a href="http://localhost/site-publicitaire/Engagements">Engagements</a>
         <a class="etsy" href="https://www.etsy.com/de/shop/SandyetMikydesign">
