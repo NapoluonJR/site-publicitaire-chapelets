@@ -18,7 +18,7 @@
 </head>
 
 <body>
-  <?php include "../reutilisable/header.php" ?>
+  <?php include "../site-publicitaire/reutilisable/header.php" ?>
   <main>
     <img
       class="fleurblancheg1"
@@ -131,7 +131,7 @@
       src="../reutilisable/images/fleurblanche_ecru.png"
       alt="fleurblanche" />
   </main>
-  <?php include "../reutilisable/footer.php" ?>
+  <?php include "../site-publicitaire/reutilisable/footer.php" ?>
   <script src="../reutilisable/script.js"></script>
 </body>
 
